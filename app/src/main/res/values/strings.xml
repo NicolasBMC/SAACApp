@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">PictoVoice</string>
+    <string name="pictogram_image">Pictograma</string>
+    <string name="search_hint">Buscar por nombre o categoría</string>
+    <string name="create_phrases">Crear Frases</string>
+    <string name="my_pictograms">Mis Pictogramas</string>
+    <string name="settings">Configuración</string>
+    <string name="home">Inicio</string>
+    <string name="phrases">Frases</string>
+    <string name="search">Buscar</string>
+    <string name="new_pictogram">Nuevo Pictograma</string>
+    <string name="options">Opciones</string>
+    <string name="my_pictos">Mis Pictos</string>
+</resources>

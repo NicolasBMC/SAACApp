@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background">
+
+    <!-- Título de la sección -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Crear Frases"
+        android:textSize="@dimen/text_size_headline"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:padding="@dimen/spacing_medium"
+        android:background="@color/surface" />
+
+    <!-- Opciones (pictogramas disponibles) -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="3"
+        android:layout_margin="@dimen/spacing_medium"
+        app:cardCornerRadius="@dimen/corner_radius_large"
+        app:cardElevation="@dimen/elevation_card"
+        app:cardBackgroundColor="@color/surface">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Selecciona pictogramas"
+                android:textSize="@dimen/text_size_subtitle"
+                android:textStyle="bold"
+                android:textColor="@color/text_secondary"
+                android:padding="@dimen/spacing_medium" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerOpciones"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:padding="@dimen/spacing_small"
+                android:clipToPadding="false" />
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Frase construida + botones -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="2"
+        android:layout_margin="@dimen/spacing_medium"
+        app:cardCornerRadius="@dimen/corner_radius_large"
+        app:cardElevation="@dimen/elevation_card"
+        app:cardBackgroundColor="@color/surface">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="@dimen/spacing_medium">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tu frase"
+                android:textSize="@dimen/text_size_subtitle"
+                android:textStyle="bold"
+                android:textColor="@color/text_secondary"
+                android:paddingBottom="@dimen/spacing_small" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:orientation="horizontal">
+
+                <!-- Frase (pictogramas seleccionados) -->
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/recyclerFrase"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:background="@drawable/phrase_container_background"
+                    android:padding="@dimen/spacing_small"
+                    android:clipToPadding="false" />
+
+                <!-- Botones laterales con diseño mejorado -->
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:layout_marginStart="@dimen/spacing_medium">
+
+                    <!-- Botón Borrar último -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnBorrarUltimo"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="@dimen/spacing_small"
+                        android:text="Borrar"
+                        android:textColor="@color/warning"
+                        app:icon="@drawable/ic_backspace"
+                        app:iconTint="@color/warning"
+                        app:strokeColor="@color/warning"
+                        app:cornerRadius="@dimen/corner_radius_medium" />
+
+                    <!-- Botón Limpiar todo -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnBorrarTodo"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="@dimen/spacing_small"
+                        android:text="Limpiar"
+                        android:textColor="@color/error"
+                        app:icon="@drawable/ic_delete"
+                        app:iconTint="@color/error"
+                        app:strokeColor="@color/error"
+                        app:cornerRadius="@dimen/corner_radius_medium" />
+
+                    <!-- Botón Decir con énfasis -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnDecirFrase"
+                        style="@style/Widget.Material3.Button.ElevatedButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/button_height_large"
+                        android:text="Decir"
+                        android:textSize="@dimen/text_size_subtitle"
+                        android:textStyle="bold"
+                        android:backgroundTint="@color/secondary"
+                        app:icon="@drawable/ic_volume"
+                        app:iconTint="@color/text_on_primary"
+                        app:cornerRadius="@dimen/corner_radius_medium"
+                        app:elevation="@dimen/elevation_button" />
+
+                </LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+</LinearLayout>

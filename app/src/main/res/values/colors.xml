@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores primarios - Paleta moderna y amigable -->
+    <color name="primary">#4A90E2</color>
+    <color name="primary_dark">#2E5F8F</color>
+    <color name="primary_light">#7FB3EA</color>
+    
+    <!-- Colores secundarios -->
+    <color name="secondary">#50C878</color>
+    <color name="secondary_dark">#3A9B5C</color>
+    <color name="secondary_light">#7DD89A</color>
+    
+    <!-- Colores de acento -->
+    <color name="accent">#FF9500</color>
+    <color name="accent_light">#FFB84D</color>
+    
+    <!-- Colores de fondo -->
+    <color name="background">#F8F9FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F0F4F8</color>
+    
+    <!-- Colores de texto -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    
+    <!-- Colores de estado -->
+    <color name="success">#10B981</color>
+    <color name="warning">#F59E0B</color>
+    <color name="error">#EF4444</color>
+    <color name="info">#3B82F6</color>
+    
+    <!-- Colores de categorías (para pictogramas) -->
+    <color name="category_animals">#FF6B9D</color>
+    <color name="category_food">#FFA94D</color>
+    <color name="category_places">#4ECDC4</color>
+    <color name="category_actions">#A8E6CF</color>
+    <color name="category_emotions">#FFD93D</color>
+    <color name="category_people">#95B8D1</color>
+    
+    <!-- Colores de sombra y overlay -->
+    <color name="shadow">#1A000000</color>
+    <color name="overlay">#80000000</color>
+    <color name="divider">#E5E7EB</color>
+    
+    <!-- Colores heredados (compatibilidad) -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

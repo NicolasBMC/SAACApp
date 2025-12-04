@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <!-- Contenedor principal -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- Barra superior mejorada con Material Design -->
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/toolbar_gradient"
+            android:elevation="4dp"
+            android:minHeight="?attr/actionBarSize"
+            android:theme="@style/ThemeOverlay.MaterialComponents.Dark.ActionBar"
+            app:titleTextColor="@color/text_on_primary">
+
+            <!-- Contenedor de botones de navegación -->
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingVertical="@dimen/spacing_small">
+
+                    <!-- Botón Inicio -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnInicio"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/button_height"
+                        android:layout_marginHorizontal="@dimen/spacing_tiny"
+                        android:drawableTop="@drawable/ic_home"
+                        android:drawableTint="@color/text_on_primary"
+                        android:text="Inicio"
+                        android:textColor="@color/text_on_primary"
+                        android:textSize="@dimen/text_size_caption"
+                        app:cornerRadius="@dimen/corner_radius_medium"
+                        app:iconPadding="@dimen/spacing_tiny"
+                        app:rippleColor="@color/primary_light" />
+
+                    <!-- Botón Frases -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnFrases"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/button_height"
+                        android:layout_marginHorizontal="@dimen/spacing_tiny"
+                        android:drawableTop="@drawable/ic_chat"
+                        android:drawableTint="@color/text_on_primary"
+                        android:text="Frases"
+                        android:textColor="@color/text_on_primary"
+                        android:textSize="@dimen/text_size_caption"
+                        app:cornerRadius="@dimen/corner_radius_medium"
+                        app:iconPadding="@dimen/spacing_tiny"
+                        app:rippleColor="@color/primary_light" />
+
+                    <!-- Botón Buscar -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnBuscar"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/button_height"
+                        android:layout_marginHorizontal="@dimen/spacing_tiny"
+                        android:drawableTop="@drawable/ic_search"
+                        android:drawableTint="@color/text_on_primary"
+                        android:text="Buscar"
+                        android:textColor="@color/text_on_primary"
+                        android:textSize="@dimen/text_size_caption"
+                        app:cornerRadius="@dimen/corner_radius_medium"
+                        app:iconPadding="@dimen/spacing_tiny"
+                        app:rippleColor="@color/primary_light" />
+
+                    <!-- Botón Nuevo -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnNuevo"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/button_height"
+                        android:layout_marginHorizontal="@dimen/spacing_tiny"
+                        android:drawableTop="@drawable/ic_add"
+                        android:drawableTint="@color/text_on_primary"
+                        android:text="Nuevo"
+                        android:textColor="@color/text_on_primary"
+                        android:textSize="@dimen/text_size_caption"
+                        app:cornerRadius="@dimen/corner_radius_medium"
+                        app:iconPadding="@dimen/spacing_tiny"
+                        app:rippleColor="@color/primary_light" />
+
+                    <!-- Botón Opciones -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnOpciones"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/button_height"
+                        android:layout_marginHorizontal="@dimen/spacing_tiny"
+                        android:drawableTop="@drawable/ic_settings"
+                        android:drawableTint="@color/text_on_primary"
+                        android:text="Opciones"
+                        android:textColor="@color/text_on_primary"
+                        android:textSize="@dimen/text_size_caption"
+                        app:cornerRadius="@dimen/corner_radius_medium"
+                        app:iconPadding="@dimen/spacing_tiny"
+                        app:rippleColor="@color/primary_light" />
+
+                    <!-- Botón Mis Pictos -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnMisPictos"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/button_height"
+                        android:layout_marginHorizontal="@dimen/spacing_tiny"
+                        android:drawableTop="@drawable/ic_favorite"
+                        android:drawableTint="@color/text_on_primary"
+                        android:text="Mis Pictos"
+                        android:textColor="@color/text_on_primary"
+                        android:textSize="@dimen/text_size_caption"
+                        app:cornerRadius="@dimen/corner_radius_medium"
+                        app:iconPadding="@dimen/spacing_tiny"
+                        app:rippleColor="@color/primary_light" />
+
+                </LinearLayout>
+            </HorizontalScrollView>
+        </com.google.android.material.appbar.MaterialToolbar>
+
+        <!-- Contenedor de fragments con elevación sutil -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_margin="@dimen/spacing_small"
+            app:cardCornerRadius="@dimen/corner_radius_large"
+            app:cardElevation="@dimen/elevation_card"
+            app:cardBackgroundColor="@color/surface">
+
+            <FrameLayout
+                android:id="@+id/fragment_container"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
